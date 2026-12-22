@@ -19,7 +19,7 @@ I’m most interested in **systems design** — working out rules, models, and e
 
 I'm open to software development and data roles where deep experience and careful thinking are assets. I work well independently and value environments where thoughtful problem-solving and clear decision-making are important.
 
-I'm not looking for a stepping stone. I'm looking for *work worth doing*.
+I seek *work worth doing*. If I believe in your cause, and have the right tools to get things done, I'll be all-in.
 
 # Technologies & Tools
 - **Languages:** C#, Python, SQL, Visual FoxPro
