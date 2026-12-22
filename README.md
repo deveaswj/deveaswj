@@ -12,7 +12,7 @@ The platforms and tools may change, but the core problem doesn’t: building sof
 
 I've stayed current through contract work, independent projects, and formal study. I spent nine months at a game studio, where I trained in Unity and contributed to a tactical RPG in development before the studio closed. I've been making and sharing games of my own design since 2020. I balance my project work with household management and caregiving.
 
-I'm currently completing an Intermediate Data Analytics certification program, picking up tools like R, Tableau, Power BI, and modern SQL to complement the kind of work I’ve been doing for years.
+In 2026 I entered an Intermediate Data Analytics certification program, to study and practice with tools like R, Tableau, Power BI, and modern SQL, to complement the kind of work I’ve been doing for years.
 
 # What I'm Looking For
 I’m most interested in **systems design** — working out rules, models, and emergent behavior, then turning them into something people actually use. That could mean game systems, simulation tools, data pipelines, or something altogether new to me yet still adjacent.
