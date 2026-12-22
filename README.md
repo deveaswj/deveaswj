@@ -8,7 +8,7 @@ My career started when I was talent-scouted out of a CS program by a land resour
 That work gave me a deep foundation in statistical modeling, spatial analysis, relational databases, and the particular discipline of writing software that people depend on.
 
 # What I've Done Since
-The platforms and tools may change, but the core problem doesn’t: building software for real users, under constraints that actually matter. That kind of work changes how you approach problems — you stop guessing and start accounting for consequences.
+The platforms and tools may change, but the core challenge remains: building software for real users, under constraints that actually matter. That kind of work changes how you approach problems. You stop guessing, and start accounting for consequences.
 
 I've stayed current through contract work, independent projects, and formal study. I spent nine months at a game studio, where I trained in Unity and contributed to a tactical RPG in development before the studio closed. I've been making and sharing games of my own design since 2020. I balance my project work with household management and caregiving.
 
